@@ -368,6 +368,10 @@ Jump to a Phase:
 |---|---|---|
 |[**🌐1- Machine Learning and LLM System Design Case Studies**](https://www.hubnx.com/nodes/9fffa434-b4d0-47d2-9e66-1db513b1fb97)|500+ Case Studies of Machine Learning and LLM System Design|---|
 |[**🌐2- 21 AI Projects You Must Include in Your AI Resume in 2026**](https://www.interviewquery.com/p/ai-project-ideas)|500+ Case Studies of Machine Learning and LLM System Design|---|
+|[**[7 Chinese-speaking learners: Python AI project video directory](https://resources.packscena.com/resources/python-23fcdabbef05/)|Chinese-speaking learners: Python AI project video directory|---|
+
+
+  
 
 ##  🔹Chapter2: - **Important Tutorials**
 | Title/link| Description | Code |
@@ -556,7 +560,7 @@ Jump to a Phase:
    14.   [Mathematics behind Data Science](https://www.youtube.com/watch?v=iq1pqWaXgOw&list=PLKR38d5oOkckjyQFQLjYumMJSgRCEpKeK)
    15.   [Machine Learning Projects](https://github.com/aswintechguy/Machine-Learning-Projects)
    16.   [7 Computer Vision Projects for All Levels](https://www.kdnuggets.com/7-computer-vision-projects-for-all-levels)
-   17.   [7 Chinese-speaking learners: Python AI project video directory](https://resources.packscena.com/resources/python-23fcdabbef05/)
+   17. 
 
   details>
 </details>
