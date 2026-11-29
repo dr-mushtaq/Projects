@@ -556,6 +556,7 @@ Jump to a Phase:
    14.   [Mathematics behind Data Science](https://www.youtube.com/watch?v=iq1pqWaXgOw&list=PLKR38d5oOkckjyQFQLjYumMJSgRCEpKeK)
    15.   [Machine Learning Projects](https://github.com/aswintechguy/Machine-Learning-Projects)
    16.   [7 Computer Vision Projects for All Levels](https://www.kdnuggets.com/7-computer-vision-projects-for-all-levels)
+   17.   [7 Chinese-speaking learners: Python AI project video directory](https://resources.packscena.com/resources/python-23fcdabbef05/)
 
   details>
 </details>
